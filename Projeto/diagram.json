@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "author": "SensorCane ESP32 (Versao Wokwi Nativa)",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-v1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-hc-sr04", "id": "ultrasonic", "top": -140, "left": 120, "attrs": {} },
+    { "type": "wokwi-slide-switch", "id": "switch", "top": 120, "left": 140, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "led-state",
+      "top": -120,
+      "left": -120,
+      "attrs": { "color": "blue", "label": "Estado" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -60,
+      "left": -120,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led-motor",
+      "top": 80,
+      "left": -120,
+      "attrs": { "color": "red", "label": "Vibracao (PWM)" }
+    },
+    { "type": "wokwi-resistor", "id": "r2", "top": 20, "left": -120, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    [ "esp:GND.1", "ultrasonic:GND", "black", [ "v-10", "h90" ] ],
+    [ "esp:5V", "ultrasonic:VCC", "red", [ "v-20", "h80" ] ],
+    [ "esp:D5", "ultrasonic:TRIG", "blue", [ "v-30", "h70" ] ],
+    [ "esp:D18", "ultrasonic:ECHO", "purple", [ "v-40", "h60" ] ],
+    [ "esp:GND.1", "switch:2", "black", [ "v30", "h80" ] ],
+    [ "esp:D23", "switch:1", "yellow", [ "v20", "h90" ] ],
+    [ "esp:D4", "r1:1", "green", [ "v-20", "h-50" ] ],
+    [ "r1:2", "led-state:A", "green", [ "v-20" ] ],
+    [ "led-state:C", "esp:GND.1", "black", [ "v-20", "h50" ] ],
+    [ "esp:D19", "r2:1", "orange", [ "v20", "h-50" ] ],
+    [ "r2:2", "led-motor:A", "orange", [ "v20" ] ],
+    [ "led-motor:C", "esp:GND.1", "black", [ "v20", "h50" ] ],
+    [ "ultrasonic:VCC", "esp:VIN", "red", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
