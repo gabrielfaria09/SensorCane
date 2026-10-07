@@ -1,7 +1,7 @@
 const int trigPin = 26; //pino trigger do ultrassônico
 const int echoPin = 25; //pino echo do ultrassônico
 const int motorPin = 32; // pino de controle do motor (PWM)
-const int distMin = 30; //distância mínima / vibração máxima
+const int distMin = 10; //distância mínima / vibração máxima
 const int distMax = 100; //distância máxima/ vibração mínima
 
 //Dispara a onda ultrassônica e retorna a distância através da função pulseIn().
