@@ -67,10 +67,10 @@
 Como o projeto está em fase de prototipagem, as seguintes melhorias estão planejadas:
 
 - [ ] **Hardware Real:** Substituição do LED vermelho por um motor ERM/LRA com driver de acionamento (transistor/MOSFET).
-- [ ] **Alimentação Autônoma:** Integração de circuito de carga e bateria LiPo/18650 para uso portátil.
+- [x] **Alimentação Autônoma:** Integração de circuito de carga e bateria LiPo/18650 para uso portátil.
 - [ ] **Novos Sensores:** Adição de múltiplos sensores de distância (para cobrir degraus e obstáculos à altura da cabeça).
-- [ ] **Conectividade sem Fio:** Integração via Bluetooth / Wi-Fi com smartphone para emissão de alertas sonoros e localização GPS.
-- [ ] **Design Ergonômico:** Modelagem e impressão 3D de uma manopla leve e resistente para acoplar os circuitos.
+- [x] **Conectividade sem Fio:** Integração via Bluetooth / Wi-Fi com smartphone para emissão de alertas sonoros e localização GPS.
+- [x] **Design Ergonômico:** Modelagem e impressão 3D de uma manopla leve e resistente para acoplar os circuitos.
 
 ---
 
